@@ -1,0 +1,22 @@
+{
+  "category": "cable",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 150,
+  "instance_auroc": 0.7196401799100449,
+  "full_pixel_auroc": 0.8579641288355252,
+  "anomaly_pixel_auroc": 0.8579739198507286,
+  "image_aupr": 0.8123743913092489,
+  "pro": 0.653982499014653,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/cable/train/good/069.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}
