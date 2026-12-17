@@ -1,0 +1,22 @@
+{
+  "category": "metal_nut",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 115,
+  "instance_auroc": 0.6197458455522972,
+  "full_pixel_auroc": 0.8577048221627244,
+  "anomaly_pixel_auroc": 0.8588629045482612,
+  "image_aupr": 0.8929858582321465,
+  "pro": 0.6611334717961436,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/metal_nut/train/good/185.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}
