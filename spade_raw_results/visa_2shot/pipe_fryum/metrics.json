@@ -1,0 +1,23 @@
+{
+  "category": "pipe_fryum",
+  "num_reference_images": 2,
+  "effective_top_k": 2,
+  "num_test_images": 150,
+  "instance_auroc": 0.6478,
+  "full_pixel_auroc": 0.979506247953324,
+  "anomaly_pixel_auroc": 0.9746782486325596,
+  "image_aupr": 0.8147713091454405,
+  "pro": 0.9069729243905128,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_2shot/pipe_fryum/train/good/092.JPG",
+    "/kaggle/working/patchcore_batch/visa_2shot/pipe_fryum/train/good/370.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "category": "toothbrush",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 42,
+  "instance_auroc": 0.6388888888888888,
+  "full_pixel_auroc": 0.9820383707563108,
+  "anomaly_pixel_auroc": 0.9784013532319791,
+  "image_aupr": 0.8202506394578868,
+  "pro": 0.8467854522434608,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/toothbrush/train/good/007.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/toothbrush/train/good/023.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/toothbrush/train/good/027.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/toothbrush/train/good/038.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

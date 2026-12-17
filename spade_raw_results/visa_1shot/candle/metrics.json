@@ -1,0 +1,22 @@
+{
+  "category": "candle",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 200,
+  "instance_auroc": 0.4643999999999999,
+  "full_pixel_auroc": 0.9803828114405432,
+  "anomaly_pixel_auroc": 0.9751609932731704,
+  "image_aupr": 0.4683016377015274,
+  "pro": 0.9438219495145443,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_1shot/candle/train/good/0099.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

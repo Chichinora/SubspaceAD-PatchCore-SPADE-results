@@ -1,0 +1,25 @@
+{
+  "category": "tile",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 117,
+  "instance_auroc": 0.9123376623376624,
+  "full_pixel_auroc": 0.928699970396108,
+  "anomaly_pixel_auroc": 0.9079643241241305,
+  "image_aupr": 0.9700000800069608,
+  "pro": 0.8132025183919815,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/tile/train/good/083.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/tile/train/good/130.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/tile/train/good/200.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/tile/train/good/222.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

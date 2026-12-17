@@ -1,0 +1,25 @@
+{
+  "category": "cable",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 150,
+  "instance_auroc": 0.7516866566716642,
+  "full_pixel_auroc": 0.8981801409306595,
+  "anomaly_pixel_auroc": 0.8953161238737193,
+  "image_aupr": 0.832230272353125,
+  "pro": 0.7381707128732051,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/cable/train/good/022.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/cable/train/good/069.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/cable/train/good/157.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/cable/train/good/214.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "category": "wood",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 79,
+  "instance_auroc": 0.9535087719298244,
+  "full_pixel_auroc": 0.9492217187207926,
+  "anomaly_pixel_auroc": 0.9362051577110462,
+  "image_aupr": 0.984840346502252,
+  "pro": 0.91966814643845,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/wood/train/good/065.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/wood/train/good/119.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/wood/train/good/126.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/wood/train/good/190.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

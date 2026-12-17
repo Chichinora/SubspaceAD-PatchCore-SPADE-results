@@ -1,0 +1,22 @@
+{
+  "category": "chewinggum",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 150,
+  "instance_auroc": 0.867,
+  "full_pixel_auroc": 0.9724923166726692,
+  "anomaly_pixel_auroc": 0.9683187446479831,
+  "image_aupr": 0.9336002856560096,
+  "pro": 0.6095907804640248,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_1shot/chewinggum/train/good/226.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

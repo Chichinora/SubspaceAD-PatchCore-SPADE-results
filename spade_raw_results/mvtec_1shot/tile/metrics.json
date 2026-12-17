@@ -1,0 +1,22 @@
+{
+  "category": "tile",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 117,
+  "instance_auroc": 0.8564213564213564,
+  "full_pixel_auroc": 0.9189398539032172,
+  "anomaly_pixel_auroc": 0.898359665232942,
+  "image_aupr": 0.9494262549927894,
+  "pro": 0.7996893552569734,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/tile/train/good/222.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

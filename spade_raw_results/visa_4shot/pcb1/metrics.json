@@ -1,0 +1,25 @@
+{
+  "category": "pcb1",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 200,
+  "instance_auroc": 0.9094,
+  "full_pixel_auroc": 0.9805335882872268,
+  "anomaly_pixel_auroc": 0.9736250192328576,
+  "image_aupr": 0.8887073953604203,
+  "pro": 0.8045757152499221,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_4shot/pcb1/train/good/0078.JPG",
+    "/kaggle/working/patchcore_batch/visa_4shot/pcb1/train/good/0600.JPG",
+    "/kaggle/working/patchcore_batch/visa_4shot/pcb1/train/good/0722.JPG",
+    "/kaggle/working/patchcore_batch/visa_4shot/pcb1/train/good/0860.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

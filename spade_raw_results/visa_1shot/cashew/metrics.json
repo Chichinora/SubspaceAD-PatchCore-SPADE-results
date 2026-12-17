@@ -1,0 +1,22 @@
+{
+  "category": "cashew",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 150,
+  "instance_auroc": 0.8624,
+  "full_pixel_auroc": 0.9618883438602582,
+  "anomaly_pixel_auroc": 0.9539913768983964,
+  "image_aupr": 0.926561889190631,
+  "pro": 0.9109279793327034,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_1shot/cashew/train/good/001.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

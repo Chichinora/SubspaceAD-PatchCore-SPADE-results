@@ -1,0 +1,22 @@
+{
+  "category": "capsules",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 160,
+  "instance_auroc": 0.4891666666666666,
+  "full_pixel_auroc": 0.953913397490115,
+  "anomaly_pixel_auroc": 0.9560187158724555,
+  "image_aupr": 0.6119101705002116,
+  "pro": 0.6902445875290638,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_1shot/capsules/train/good/302.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

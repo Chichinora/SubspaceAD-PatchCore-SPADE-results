@@ -1,0 +1,25 @@
+{
+  "category": "capsule",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 132,
+  "instance_auroc": 0.7012365376944555,
+  "full_pixel_auroc": 0.9796016786971048,
+  "anomaly_pixel_auroc": 0.9774673783527991,
+  "image_aupr": 0.9219459153423568,
+  "pro": 0.9122418891487204,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/capsule/train/good/108.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/capsule/train/good/113.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/capsule/train/good/162.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/capsule/train/good/178.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

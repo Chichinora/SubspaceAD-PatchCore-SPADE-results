@@ -1,0 +1,22 @@
+{
+  "category": "pcb4",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 201,
+  "instance_auroc": 0.8785148514851485,
+  "full_pixel_auroc": 0.862366362527739,
+  "anomaly_pixel_auroc": 0.8175521720165113,
+  "image_aupr": 0.8888280904100342,
+  "pro": 0.4718607364705286,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_1shot/pcb4/train/good/0184.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

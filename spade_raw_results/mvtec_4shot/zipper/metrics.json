@@ -1,0 +1,25 @@
+{
+  "category": "zipper",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 151,
+  "instance_auroc": 0.9382878151260504,
+  "full_pixel_auroc": 0.982824997255264,
+  "anomaly_pixel_auroc": 0.9796109401439642,
+  "image_aupr": 0.9835155453893736,
+  "pro": 0.9472885648243028,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/zipper/train/good/135.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/zipper/train/good/158.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/zipper/train/good/196.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/zipper/train/good/203.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

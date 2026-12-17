@@ -1,0 +1,22 @@
+{
+  "category": "transistor",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 100,
+  "instance_auroc": 0.8245833333333332,
+  "full_pixel_auroc": 0.7978333045232109,
+  "anomaly_pixel_auroc": 0.7796245859078903,
+  "image_aupr": 0.8244866322314346,
+  "pro": 0.6555114299300735,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/transistor/train/good/204.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

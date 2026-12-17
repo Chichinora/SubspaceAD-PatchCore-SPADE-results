@@ -1,0 +1,22 @@
+{
+  "category": "zipper",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 151,
+  "instance_auroc": 0.9283088235294118,
+  "full_pixel_auroc": 0.969198498081625,
+  "anomaly_pixel_auroc": 0.9655644669279055,
+  "image_aupr": 0.9808135637290044,
+  "pro": 0.9019443591537344,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/zipper/train/good/196.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

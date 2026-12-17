@@ -1,0 +1,25 @@
+{
+  "category": "macaroni2",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 200,
+  "instance_auroc": 0.4874,
+  "full_pixel_auroc": 0.9651866011406718,
+  "anomaly_pixel_auroc": 0.9643213851220411,
+  "image_aupr": 0.4792849972054852,
+  "pro": 0.742442350305176,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_4shot/macaroni2/train/good/0118.JPG",
+    "/kaggle/working/patchcore_batch/visa_4shot/macaroni2/train/good/0461.JPG",
+    "/kaggle/working/patchcore_batch/visa_4shot/macaroni2/train/good/0645.JPG",
+    "/kaggle/working/patchcore_batch/visa_4shot/macaroni2/train/good/0695.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

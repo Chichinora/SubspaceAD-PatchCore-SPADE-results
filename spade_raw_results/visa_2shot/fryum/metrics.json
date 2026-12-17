@@ -1,0 +1,23 @@
+{
+  "category": "fryum",
+  "num_reference_images": 2,
+  "effective_top_k": 2,
+  "num_test_images": 150,
+  "instance_auroc": 0.8128000000000001,
+  "full_pixel_auroc": 0.8816047289635267,
+  "anomaly_pixel_auroc": 0.8767390974125002,
+  "image_aupr": 0.9092614899441084,
+  "pro": 0.7179869765425886,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/visa_2shot/fryum/train/good/279.JPG",
+    "/kaggle/working/patchcore_batch/visa_2shot/fryum/train/good/499.JPG"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "category": "metal_nut",
+  "num_reference_images": 4,
+  "effective_top_k": 4,
+  "num_test_images": 115,
+  "instance_auroc": 0.5596285434995113,
+  "full_pixel_auroc": 0.924361011461542,
+  "anomaly_pixel_auroc": 0.9261102695347074,
+  "image_aupr": 0.8704003752798017,
+  "pro": 0.8288692934105535,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_4shot/metal_nut/train/good/033.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/metal_nut/train/good/096.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/metal_nut/train/good/185.png",
+    "/kaggle/working/patchcore_batch/mvtec_4shot/metal_nut/train/good/204.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}

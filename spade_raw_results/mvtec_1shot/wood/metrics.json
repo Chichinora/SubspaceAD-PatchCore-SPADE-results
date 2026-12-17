@@ -1,0 +1,22 @@
+{
+  "category": "wood",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 79,
+  "instance_auroc": 0.8771929824561403,
+  "full_pixel_auroc": 0.9455902650587408,
+  "anomaly_pixel_auroc": 0.933159814184751,
+  "image_aupr": 0.955890966172387,
+  "pro": 0.9150021089654568,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/wood/train/good/065.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}
