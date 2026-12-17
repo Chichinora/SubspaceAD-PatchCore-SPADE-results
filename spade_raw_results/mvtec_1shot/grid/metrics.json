@@ -1,0 +1,22 @@
+{
+  "category": "grid",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 78,
+  "instance_auroc": 0.3174603174603175,
+  "full_pixel_auroc": 0.6917607549174407,
+  "anomaly_pixel_auroc": 0.6984398446743543,
+  "image_aupr": 0.6282594670469616,
+  "pro": 0.3619231557378528,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/grid/train/good/156.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}
