@@ -1,0 +1,82 @@
+method,dataset,shot,category,instance_auroc,image_aupr,full_pixel_auroc,pro,result_source
+SPADE,MVTec AD,1,bottle,0.892063492063492,0.9636763144955018,0.9637629014739711,0.9242190998167744,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,cable,0.7196401799100449,0.8123743913092489,0.8579641288355252,0.653982499014653,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,capsule,0.6274431591543678,0.901997656689832,0.9656097660667732,0.8845888938105325,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,carpet,0.9081059390048154,0.9719499282454266,0.9881222499946796,0.957340112006796,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,grid,0.3174603174603175,0.6282594670469616,0.6917607549174407,0.3619231557378528,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,hazelnut,0.7889285714285715,0.8545251051951976,0.9760444026059188,0.9359158087540544,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,leather,0.8016304347826086,0.9331469563105936,0.9931447953533388,0.9821469933015948,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,metal_nut,0.6197458455522972,0.8929858582321465,0.8577048221627244,0.6611334717961436,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,pill,0.63202400436443,0.9124887860796944,0.9362727689838914,0.9201827077434972,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,screw,0.4753023160483706,0.718143473283959,0.931011073560448,0.7704716108912972,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,tile,0.8564213564213564,0.9494262549927894,0.9189398539032172,0.7996893552569734,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,toothbrush,0.6222222222222223,0.8334451314841813,0.9766889531683728,0.8122184945041129,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,transistor,0.8245833333333332,0.8244866322314346,0.7978333045232109,0.6555114299300735,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,wood,0.8771929824561403,0.955890966172387,0.9455902650587408,0.9150021089654568,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,1,zipper,0.9283088235294118,0.9808135637290044,0.969198498081625,0.9019443591537344,/kaggle/working/spade_official_results/mvtec_1shot/spade_mvtec_1shot_official_pro_summary.csv
+SPADE,MVTec AD,2,bottle,0.9309523809523808,0.9759987353429742,0.9683325804920734,0.9321257748092434,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,cable,0.7192653673163418,0.8052578181438678,0.8827430220174335,0.6913348542007135,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,capsule,0.6465895492620664,0.9132766119331592,0.971612552254598,0.8953593807612231,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,carpet,0.8948635634028892,0.9668053280674616,0.988713702736345,0.9593932602016232,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,grid,0.327485380116959,0.6363345915189421,0.779848708140236,0.503679429079652,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,hazelnut,0.8121428571428572,0.8783267206268592,0.976780910421217,0.9375135616841056,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,leather,0.8376358695652174,0.9483155736922008,0.9932698207348613,0.982151719628737,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,metal_nut,0.5977517106549364,0.8808913735656657,0.9070207022856148,0.7834153968246359,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,pill,0.6445717403164212,0.9234157355103964,0.9350777158428994,0.9215827217995634,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,screw,0.4353351096536175,0.7019426253422039,0.9363095714776316,0.7816067743094745,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,tile,0.8924963924963926,0.9621588291427026,0.9208250573958228,0.8023004466572199,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,toothbrush,0.6194444444444445,0.8221863569776533,0.9791595829996936,0.8174814784375222,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,transistor,0.8383333333333334,0.8219876296217739,0.8219502683491965,0.6887592338575362,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,wood,0.9105263157894736,0.9700397864090234,0.947809314129896,0.9175599374635912,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,2,zipper,0.9254201680672268,0.9798967254335004,0.9802373004915904,0.9380951002606472,/kaggle/working/spade_official_results/mvtec_2shot/spade_mvtec_2shot_official_pro_summary.csv
+SPADE,MVTec AD,4,bottle,0.9357142857142856,0.9779705014894352,0.9713309592628052,0.937571262895744,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,cable,0.7516866566716642,0.832230272353125,0.8981801409306595,0.7381707128732051,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,capsule,0.7012365376944555,0.9219459153423568,0.9796016786971048,0.9122418891487204,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,carpet,0.8996789727126806,0.9684720648558104,0.9891333023894644,0.960868735756522,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,grid,0.3350041771094403,0.6460168358777605,0.8360126806921072,0.6371988614301638,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,hazelnut,0.7967857142857143,0.8884098993949623,0.9788556304284846,0.9403803388793882,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,leather,0.8651494565217391,0.9572120443356436,0.9933331035908648,0.98253736926851,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,metal_nut,0.5596285434995113,0.8704003752798017,0.924361011461542,0.8288692934105535,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,pill,0.6522094926350246,0.9243967415062062,0.9390611557525796,0.925982787007156,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,screw,0.4515269522443123,0.7016393551384601,0.9500339276480184,0.8249041788426863,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,tile,0.9123376623376624,0.9700000800069608,0.928699970396108,0.8132025183919815,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,toothbrush,0.6388888888888888,0.8202506394578868,0.9820383707563108,0.8467854522434608,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,transistor,0.8658333333333333,0.8374415466480012,0.8515535394721225,0.7317496426982473,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,wood,0.9535087719298244,0.984840346502252,0.9492217187207926,0.91966814643845,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,MVTec AD,4,zipper,0.9382878151260504,0.9835155453893736,0.982824997255264,0.9472885648243028,/kaggle/working/spade_official_results/mvtec_4shot/spade_mvtec_4shot_official_pro_summary.csv
+SPADE,VisA,1,candle,0.4643999999999999,0.4683016377015274,0.9803828114405432,0.9438219495145443,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,capsules,0.4891666666666666,0.6119101705002116,0.953913397490115,0.6902445875290638,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,cashew,0.8624,0.926561889190631,0.9618883438602582,0.9109279793327034,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,chewinggum,0.867,0.9336002856560096,0.9724923166726692,0.6095907804640248,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,fryum,0.749,0.8719075661460002,0.8734455041589976,0.6765752727311691,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,macaroni1,0.4807,0.4750905012223463,0.982686449696989,0.8173683404893919,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,macaroni2,0.4623,0.4861716939478162,0.9520171463972728,0.6986008788100065,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,pcb1,0.8971,0.8706108827873331,0.9014385564351888,0.6843792348968285,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,pcb2,0.6970000000000001,0.735044342395112,0.9199136905415696,0.6568926709943437,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,pcb3,0.6045544554455445,0.629263882882851,0.9601976851250624,0.6914123215578004,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,pcb4,0.8785148514851485,0.8888280904100342,0.862366362527739,0.4718607364705286,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,1,pipe_fryum,0.6297999999999999,0.8049358317951864,0.979250736931783,0.8879658987549409,/kaggle/working/spade_official_results/visa_1shot/spade_visa_1shot_official_pro_summary.csv
+SPADE,VisA,2,candle,0.5168999999999999,0.5084145874149354,0.9829909972863928,0.9505658048039838,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,capsules,0.6393333333333333,0.7413702482732913,0.9691642045677944,0.761930638046545,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,cashew,0.837,0.9059276800959932,0.9572206746319682,0.9016184124974592,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,chewinggum,0.8744,0.938398204168472,0.975467860106274,0.6253774226050413,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,fryum,0.8128000000000001,0.9092614899441084,0.8816047289635267,0.7179869765425886,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,macaroni1,0.4845,0.474919387958676,0.988241417339295,0.8674622395763232,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,macaroni2,0.5104,0.5090277608859117,0.9613187818064628,0.7334925697447879,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,pcb1,0.7829999999999999,0.7989735553088826,0.9740327943522004,0.7452116523578741,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,pcb2,0.7265,0.7285594076352263,0.9371231644889676,0.7235574417351253,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,pcb3,0.5818811881188118,0.6136628832671223,0.9681205180715612,0.7359269439382874,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,pcb4,0.9162376237623764,0.921895784184338,0.8849449397853859,0.5402137607556468,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,2,pipe_fryum,0.6478,0.8147713091454405,0.979506247953324,0.9069729243905128,/kaggle/working/spade_official_results/visa_2shot/spade_visa_2shot_official_pro_summary.csv
+SPADE,VisA,4,candle,0.582,0.5393106634452183,0.9843436939614638,0.9549637478586912,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,capsules,0.67,0.7445166422788476,0.9753487257359242,0.7795867219376439,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,cashew,0.874,0.9281203064178776,0.9591797296843314,0.906797842262078,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,chewinggum,0.8660000000000001,0.9353772754796604,0.9800661750548916,0.6522068379924119,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,fryum,0.8198,0.9118278061318998,0.892729354250613,0.7552561032929372,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,macaroni1,0.5061,0.4867256198872689,0.9928244229061356,0.910652821383508,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,macaroni2,0.4874,0.4792849972054852,0.9651866011406718,0.742442350305176,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,pcb1,0.9094,0.8887073953604203,0.9805335882872268,0.8045757152499221,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,pcb2,0.6855,0.6784503134273022,0.9406490140123652,0.7419814198618591,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,pcb3,0.657920792079208,0.6804184546419496,0.9768054659886806,0.7828784931632156,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,pcb4,0.9373267326732674,0.941457356037745,0.9010070015599082,0.5969131305451988,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
+SPADE,VisA,4,pipe_fryum,0.571,0.7520577759570017,0.9820707192815736,0.9200831239467824,/kaggle/working/spade_official_results/visa_4shot/spade_visa_4shot_official_pro_summary.csv
