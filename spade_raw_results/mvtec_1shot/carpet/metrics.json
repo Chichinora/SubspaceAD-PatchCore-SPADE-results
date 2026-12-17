@@ -1,0 +1,22 @@
+{
+  "category": "carpet",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 117,
+  "instance_auroc": 0.9081059390048154,
+  "full_pixel_auroc": 0.9881222499946796,
+  "anomaly_pixel_auroc": 0.9857995277954984,
+  "image_aupr": 0.9719499282454266,
+  "pro": 0.957340112006796,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/carpet/train/good/242.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}
