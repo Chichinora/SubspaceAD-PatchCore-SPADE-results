@@ -1,0 +1,22 @@
+{
+  "category": "pill",
+  "num_reference_images": 1,
+  "effective_top_k": 1,
+  "num_test_images": 167,
+  "instance_auroc": 0.63202400436443,
+  "full_pixel_auroc": 0.9362727689838914,
+  "anomaly_pixel_auroc": 0.9346807396732758,
+  "image_aupr": 0.9124887860796944,
+  "pro": 0.9201827077434972,
+  "reference_images": [
+    "/kaggle/working/patchcore_batch/mvtec_1shot/pill/train/good/244.png"
+  ],
+  "evaluation_protocol": {
+    "aupro_evaluator": "SubspaceAD official compute_aupro",
+    "fpr_limit": 0.3,
+    "num_thresholds": 300,
+    "connectivity": 8,
+    "threshold_type": "FPR-spaced",
+    "boundary_interpolation": true
+  }
+}
